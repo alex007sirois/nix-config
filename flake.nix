@@ -23,6 +23,10 @@
       url = "github:oddlama/agenix-rekey";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    anthropic-skills = {
+      url = "github:anthropics/skills";
+      flake = false;
+    };
     bitdefender-nix = {
       url = "git+https://bitbucket.org/amotus/bitdefender-nix.git";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -41,6 +45,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     import-tree.url = "github:denful/import-tree";
+    mattpocock-skills = {
+      url = "github:mattpocock/skills";
+      flake = false;
+    };
     nix-index-database = {
       url = "github:Mic92/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -50,6 +58,10 @@
     stylix = {
       url = "github:nix-community/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+    superpowers = {
+      url = "github:obra/superpowers";
+      flake = false;
     };
     tactical-rmm = {
       url = "git+https://bitbucket.org/amotus/tactical-rmm-nix.git";
