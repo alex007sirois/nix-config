@@ -47,8 +47,13 @@
           Never install software imperatively.
         '';
 
+        agents = {
+          reviewer = ./agents/reviewer.md;
+        };
+
         skills = {
           commit = ./skills/commit;
+          pr-review = ./skills/pr-review;
           skill-creator = "${inputs.anthropic-skills}/skills/skill-creator";
           systematic-debugging = "${inputs.superpowers}/skills/systematic-debugging";
           code-review = "${inputs.mattpocock-skills}/skills/engineering/code-review";
